@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wang-jingya.github.io/sitemap.xml
